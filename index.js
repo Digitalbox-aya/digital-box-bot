@@ -16,6 +16,29 @@ let products = [
   { id: "capcut", name: "CapCut", price: "32,000 Ks" },
   { id: "chatgpt", name: "ChatGPT", price: "44,000 Ks" },
 ];
+const gameItems = [
+  { id: "mlbb", name: "Mobile Legends", price: "စျေးညှိ/ရွေးရန်" },
+  { id: "pubg", name: "PUBG", price: "စျေးညှိ/ရွေးရန်" },
+];
+
+function categoryMenuKeyboard() {
+  return {
+    reply_markup: {
+      inline_keyboard: [
+        [{ text: "Digital product", callback_data: "cat_digital" }],
+        [{ text: "Ingame item", callback_data: "cat_game" }],
+      ],
+    },
+  };
+}
+
+function itemListKeyboard(items, backData = "back_categories") {
+  const rows = items.map((p) => [
+    { text: `${p.name} - ${p.price}`, callback_data: `buy_${p.id}` },
+  ]);
+  rows.push([{ text: "⬅️ Back", callback_data: backData }]);
+  return { reply_markup: { inline_keyboard: rows } };
+}
 
 
 const pendingOrders = new Map();
