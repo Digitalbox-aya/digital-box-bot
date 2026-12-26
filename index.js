@@ -14,7 +14,7 @@ let products = [
   { id: "muse-ai", name: "Muse AI", price: "5,400 Ks" },
   { id: "canva", name: "Canva", price: "5,500 Ks" },
   { id: "capcut", name: "CapCut", price: "32,000 Ks" },
-  { id: "chatgpt", name: "ChatGPT", price: "44,000 Ks" },
+  { id: "chatgpt", name: "ChatGPT", price: "45,000 Ks" },
 ];
 
 
