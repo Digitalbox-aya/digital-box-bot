@@ -11,11 +11,12 @@ if (!token) {
 const bot = new TelegramBot(token, { polling: true });
 
 let products = [
-  { id: "turbo-vpn", name: "Turbo VPN", price: "$5" },
-  { id: "notta", name: "Notta", price: "$8" },
-  { id: "wondershare", name: "Wondershare", price: "$12" },
-  { id: "netwall", name: "Netwall", price: "$6" }
+  { id: "muse-ai", name: "Muse AI", price: "5,400 Ks" },
+  { id: "canva", name: "Canva", price: "5,500 Ks" },
+  { id: "capcut", name: "CapCut", price: "32,000 Ks" },
+  { id: "chatgpt", name: "ChatGPT", price: "44,000 Ks" },
 ];
+
 
 const pendingOrders = new Map();
 
